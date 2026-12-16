@@ -1,7 +1,7 @@
 ---
 title: "¡LA CHILENIDAD SE VIVIÓ CON TODO EN NUESTRA PREBÁSICA!"
 description: "¡LA CHILENIDAD SE VIVIÓ CON TODO EN NUESTRA PREBÁSICA! Una hermosa y entretenida jornada de Fiestas Patrias se vivió hoy junto a nuestros niños y niñas de la Prebasica , NT1 y NT2 de la Escuela Nuevo Toqui Caupolicán."
-pubDate: 2026-12-16
+pubDate: 2026-09-16
 cover: /images/noticias/la-chilenidad-se-vivio-con-todo-en-nuestra-prebasica-qdjk8b-portada.jpg
 categoria: "Noticias"
 draft: false
