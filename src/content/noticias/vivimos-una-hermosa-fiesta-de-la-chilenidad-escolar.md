@@ -1,6 +1,6 @@
 ---
 title: "VIVIMOS UNA HERMOSA FIESTA DE LA CHILENIDAD ESCOLAR!"
-description: "VIVIMOS UNA HERMOSA FIESTA DE LA CHILENIDAD ESCOLAR! Con mucha alegría, nuestra Escuela Nuevo Toqui Caupolicán celebró una hermosa jornada de Fiestas Patrias, llena de tradición, cultura y encuentro en comunidad."
+description: "Fiestas patrias 2026,. Con mucha alegría, nuestra Escuela Nuevo Toqui Caupolicán celebró una hermosa jornada de Fiestas Patrias, llena de tradición, cultura y encuentro en comunidad."
 pubDate: 2026-09-17
 cover: /images/noticias/vivimos-una-hermosa-fiesta-de-la-chilenidad-escolar-qed54o-portada.jpg
 categoria: "Cultura"
