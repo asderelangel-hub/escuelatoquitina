@@ -1,6 +1,6 @@
 ---
 title: "NUESTRA ESCUELA TOQUI CAUPOLICAN AGRADECE IMPORTANTE DONACIÓN DE PERCHEROS PARA EDUCACIÓN PARVULARIA"
-description: "Nuestra Escuela Toqui Caupolicán agradece importante donación de percheros para Educación Parvularia Durante la jornada de ayer, la Escuela recibió la visita de don Álvaro Alarcón, representante de Cordeco, y don Juan Carlos Polma, representante del Sindicato del ProEmpleo de Huentelolén."
+description: "Durante la jornada, la Escuela recibió la visita de don Álvaro Alarcón, representante de Cordeco, y don Juan Carlos Polma, representante del Sindicato del ProEmpleo de Huentelolén."
 pubDate: 2026-10-15
 cover: /images/noticias/nuestra-escuela-toqui-caupolican-agradece-importante-donacion-de-rxr5h8-portada.jpg
 categoria: "buenas noticias"
