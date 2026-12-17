@@ -1,6 +1,6 @@
 ---
 title: "RECONOCIENDO EL ESFUERZO Y LOS VALORES DE NUESTROS ESTUDIANTES"
-description: "RECONOCIENDO EL ESFUERZO Y LOS VALORES DE NUESTROS ESTUDIANTES"
+description: "Nuestra Escuela Nuevo Toqui Caupolicán realizó una significativa jornada de premiación para reconocer a los estudiantes que se han destacado por su rendimiento académico, constancia y compromiso, así como por demostrar valores fundamentales para una sana convivencia escolar."
 pubDate: 2026-09-24
 cover: /images/noticias/reconociendo-el-esfuerzo-y-los-valores-de-nuestros-estudiantes-rvtza8-portada.jpg
 categoria: "Noticias"
