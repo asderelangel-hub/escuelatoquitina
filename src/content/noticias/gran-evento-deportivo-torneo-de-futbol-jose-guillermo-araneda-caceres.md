@@ -1,5 +1,5 @@
 ---
-title: "⚽🏆 GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES”"
+title: "GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES”"
 description: "Con una excelente jornada deportiva y la participación de escuelas invitadas en las categorías masculina y femenina, la Escuela Toqui Caupolicán realizó con gran éxito una nueva versión de este tradicional torneo."
 pubDate: 2026-11-13
 cover: /images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-portada.jpg
@@ -24,18 +24,20 @@ Un agradecimiento muy especial a nuestros auspiciadores, quienes año tras año 
 
 ESCUELA TOQUI CAUPOLICÁN: EDUCANDO A TRAVÉS DEL DEPORTE Y LA SANA CONVIVENCIA.
 
-![⚽🏆 GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 1](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-1.jpg)
+![GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 1](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-1.jpg)
 
-![⚽🏆 GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 2](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-2.jpg)
+![GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 2](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-2.jpg)
 
-![⚽🏆 GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 3](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-3.jpg)
+![GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 3](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-3.jpg)
 
-![⚽🏆 GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 4](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-4.jpg)
+![GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 4](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-4.jpg)
 
-![⚽🏆 GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 5](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-5.jpg)
+![GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 5](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-5.jpg)
 
-![⚽🏆 GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 6](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-6.jpg)
+![GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 6](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-6.jpg)
 
-![⚽🏆 GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 7](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-7.jpg)
+![GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 7](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-7.jpg)
 
-![⚽🏆 GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 8](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-8.jpg)
+![GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 8](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-8zzqsv-8.jpg)
+
+![GRAN EVENTO DEPORTIVO, TORNEO DE FÚTBOL “JOSÉ GUILLERMO ARANEDA CÁCERES” — foto 9](/images/noticias/gran-evento-deportivo-torneo-de-futbol-jose-guillermo-araneda-caceres-9072vt-9.jpg)
